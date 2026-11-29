@@ -2,7 +2,7 @@
   "title": "МinerSearch - Miner Detection and Removal",
   "titleSupport": "МinerSearch | Support the Project",
   "seo": {
-    "description": "Free utility for automatic detection and removal of hidden miners on Windows 8.1, 10 and 11. Requires .NET Framework 4.8."
+    "description": "Free utility for automatic detection and removal of hidden miners on Windows 8.1, 10 and 11: three scan modes, quarantine and detailed reports. Requires .NET Framework 4.8."
   },
   "siteName": "MinerSearch",
   "nav": {
@@ -14,7 +14,7 @@
   },
   "hero": {
     "title": "МinerSearch - Miner Detection and Removal",
-    "subtitle": "Free utility for detecting and removing hidden cryptocurrency miners on Windows systems.",
+    "subtitle": "Free utility for detecting and removing hidden miners with quick, full and selective scan modes.",
     "downloadBtn": "Download MinerSearch",
     "mirrorHint": "Can't open the archive?",
     "mirrorLink": "Download with a random filename!",
@@ -24,43 +24,31 @@
   },
   "about": {
     "desc1": "MinerSearch is a utility for detecting suspicious files, processes, services and other artifacts associated with hidden cryptocurrency miners.",
-    "desc2": "The utility scans the system, suspends malicious processes, moves files to quarantine and generates detailed reports. Console mode and command-line parameters are supported.",
+    "desc2": "The utility features a new interface with Scan, Results, Quarantine, Settings and About sections. It scans the system, suspends malicious processes, isolates threats in quarantine and generates detailed reports. Console mode and command-line parameters are supported.",
     "f1": {
-      "title": "Process Scanning",
-      "desc": "Search for suspicious processes by signatures, ports and behavior"
+      "title": "Scanning",
+      "desc": "Quick, full and selective modes: stages, depth, folder, live counters and a Stop button"
     },
     "f2": {
-      "title": "Registry Check",
-      "desc": "Analysis of startup files, unwanted settings, and suspicious entries in the system registry."
+      "title": "Results and reports",
+      "desc": "Summary with object statuses, a separate log per scan, reports folder and quarantine"
     },
     "f3": {
-      "title": "WMI and Services",
-      "desc": "Check WMI integrity and suspicious Windows services"
-    },
-    "f4": {
-      "title": "Task Scheduler",
-      "desc": "Analysis of the task scheduler and malware persistence mechanisms. Analysis in Windows Safe Mode is supported."
-    },
-    "f5": {
-      "title": "Advanced Scanning Options",
-      "desc": "Wide range of launch parameters for precise scanning configuration",
-      "more": "More"
-    },
-    "f6": {
-      "title": "Logging",
-      "desc": "Detailed reports on each scanning stage and found threats"
+      "title": "Console mode",
+      "desc": "Run without dialog boxes and use command-line options for additional scan control",
+      "more": "All command-line options"
     }
   },
   "usage": {
-    "s1": "Download the latest version from GitHub Releases and extract the archive into a separate folder.",
-    "s2": "Run application as administrator. On first launch, program offers to send scan results – this is optional.",
-    "s3": "Wait for the scan to complete.",
-    "s4": "If unknown threats are found, the \"Threat Review\" window opens: choose an action for each item (Cure, Quarantine, Delete, Terminate, Disable, Skip) or set a single action for all. The \"Set recommended\" button restores the analyzers' recommendations; automatic acceptance can be enabled in settings or with the -norev parameter.",
-    "s5": "When finished, a form opens with a brief report. \"Open Report\" shows the detailed report, and \"Open Quarantine\" opens the quarantine manager, where you can delete or restore files, scheduled tasks and services."
+    "s1": "Download the latest version from GitHub Releases and fully extract the ENTIRE archive into a separate folder.",
+    "s2": "Run MinerSearch.exe as administrator. On first launch, accept the license agreement; sending scan statistics to the developer is optional.",
+    "s3": "Choose a scan mode: quick, full (all local drives) or selective (folder, depth and stages). During the scan you can see the current stage, object and threat counters; the Stop button correctly finalizes the scan.",
+    "s4": "If unknown threats are found, the \"Threat Review\" page opens in the main window: for each item select an action (Cure, Quarantine, Delete, Terminate, Disable, Skip) or set a single action for all. \"Apply\" applies the selected actions, \"Continue with recommended\" restores the analyzers' recommendations, \"Skip all\" leaves objects untouched. Automatic acceptance can be enabled in Settings or with the -norev parameter.",
+    "s5": "The \"Results\" page shows the summary and the list of objects. From there you can open the log, the reports folder and quarantine, and reboot the computer if required. Quarantine stores files, scheduled tasks, services and registry entries: they can be restored or deleted."
   },
-  "language-change": "To change the language, create a file",
+  "language-change": "To change the language, open \"Settings\" and choose the language — the choice is saved to file",
   "language-cfg": "language.cfg",
-  "language-in": "in the program folder and specify",
+  "language-in": "in the program folder; the file can also be edited manually to specify",
   "lang-ru": "RU",
   "lang-or": "or",
   "lang-en": "EN",

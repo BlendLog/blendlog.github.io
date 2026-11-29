@@ -8,7 +8,7 @@
    <title data-i18n="title">МinerSearch - Miner Detection and Removal</title>
    <link rel="icon" href="favicon.svg" type="image/svg+xml">
    <meta name="description" id="page-description"
-      content="Free utility for automatic detection and removal of hidden miners on Windows 8.1, 10 and 11. Requires .NET Framework 4.8.">
+      content="Free utility for automatic detection and removal of hidden miners on Windows 8.1, 10 and 11: three scan modes, quarantine and detailed reports. Requires .NET Framework 4.8.">
    <meta name="robots" content="index, follow">
    <link rel="canonical" href="https://blendlog.github.io/">
    <!-- Font Awesome (GitHub, Telegram) -->
@@ -16,7 +16,7 @@
 
    <meta property="og:title" id="og-title" content="MinerSearch - Miner Detection and Removal">
    <meta property="og:description" id="og-description"
-      content="Free utility for automatic detection and removal of hidden miners on Windows 8.1, 10 and 11. Requires .NET Framework 4.8.">
+      content="Free utility for automatic detection and removal of hidden miners on Windows 8.1, 10 and 11: three scan modes, quarantine and detailed reports. Requires .NET Framework 4.8.">
    <meta property="og:url" content="https://blendlog.github.io/">
    <meta property="og:type" content="website">
    <meta name="google-site-verification" content="vbwg-HSIod8HA6sBzWFUbjnDjOeCnWfehDCyC39LEJk" />
@@ -25,7 +25,7 @@
            "@context": "https://schema.org",
            "@type": "SoftwareApplication",
            "name": "MinerSearch",
-           "description": "Free utility for automatic detection and removal of hidden miners on Windows.",
+           "description": "Free utility for automatic detection and removal of hidden miners on Windows 8.1, 10 and 11: three scan modes, quarantine and detailed reports. Requires .NET Framework 4.8.",
            "url": "https://github.com/BlendLog/MinerSearch",
             "operatingSystem": "Microsoft Windows",
             "applicationCategory": "SecurityApplication",
@@ -897,8 +897,8 @@
    <!-- Hero -->
    <section class="hero" id="home">
       <img src="images/minersearch_logo_1024.png" alt="MinerSearch" class="hero-logo-img">
-      <p class="hero-subtitle" data-i18n="hero.subtitle">Free utility for detecting and removing hidden cryptocurrency
-         miners on Windows systems.</p>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">Free utility for detecting and removing hidden miners with
+         quick, full and selective scan modes.</p>
       <div class="hero-buttons">
          <a id="download-btn" href="https://github.com/BlendLog/MinerSearch/releases" class="btn btn-primary">
             <span data-i18n="hero.downloadBtn">Download MinerSearch</span>
@@ -930,96 +930,42 @@
          <h2 class="section-title" data-i18n="nav.about">About</h2>
          <p class="section-text" data-i18n="about.desc1">MinerSearch is a utility for detecting suspicious files,
             processes, services and other artifacts associated with hidden cryptocurrency miners.</p>
-         <p class="section-text" data-i18n="about.desc2">The utility scans the system, suspends malicious processes,
-            moves files to quarantine and generates detailed reports. Console mode and command-line parameters are
-            supported.</p>
+         <p class="section-text" data-i18n="about.desc2">The utility features a new interface with Scan, Results,
+            Quarantine, Settings and About sections. It scans the system, suspends malicious processes, isolates
+            threats in quarantine and generates detailed reports. Console mode and command-line parameters are supported.</p>
          <ul class="features-list features-accordion">
             <li>
                <details class="feature-item feature-accordion-item">
                   <summary class="feature-summary">
                      <h4>
                         <i class="fa fa-search" aria-hidden="true"></i>
-                        <span data-i18n="about.f1.title">Process Scanning</span>
+                        <span data-i18n="about.f1.title">Scanning</span>
                      </h4>
                      <p data-i18n="about.f1.desc">
-                        Search for suspicious processes by signatures, ports and behavior
+                        Quick, full and selective modes: stages, depth, folder, live counters and a Stop button
                      </p>
                   </summary>
                   <div class="feature-panel">
                      <div class="feature-panel-inner console-window">
-                        <img src="images/1_scan_processes.png" alt="scan_processes">
+                        <img src="images/gui_scan.png" alt="Scan page with scan modes and stages">
                      </div>
                   </div>
                </details>
             </li>
-            <li>
-               <details class="feature-item feature-accordion-item">
-                  <summary class="feature-summary">
-                     <h4>
-                        <i class="fas fa-server"></i>
-                        <span data-i18n="about.f2.title">Registry Check</span>
-                     </h4>
-                     <p data-i18n="about.f2.desc">
-                        Analysis of startup files, unwanted settings, and suspicious entries in the system registry.
-                     </p>
-                  </summary>
-                  <div class="feature-panel">
-                     <div class="feature-panel-inner console-window">
-                        <img src="images/2_scan_registry.png" alt="РџСЂРѕРІРµСЂРєР° СЂРµРµСЃС‚СЂР°">
-                     </div>
-                  </div>
-               </details>
-            </li>
-            <li>
-               <details class="feature-item feature-accordion-item">
-                  <summary class="feature-summary">
-                     <h4>
-                        <i class="fas fa-cog"></i>
-                        <span data-i18n="about.f3.title">WMI and Services</span>
-                     </h4>
-                     <p data-i18n="about.f3.desc">
-                        Check WMI integrity and suspicious Windows services
-                     </p>
-                  </summary>
-                  <div class="feature-panel">
-                     <div class="feature-panel-inner console-window">
-                        <img src="images/3_scan_services.png" alt="WMI and Services">
-                     </div>
-                  </div>
-               </details>
-            </li>
-            <li>
-               <details class="feature-item feature-accordion-item">
-                  <summary class="feature-summary">
-                     <h4>
-                        <i class="fa fa-tasks" aria-hidden="true"></i>
-                        <span data-i18n="about.f4.title">Task Scheduler</span>
-                     </h4>
-                     <p data-i18n="about.f4.desc">Analysis of the task scheduler and malware persistence mechanisms.
-                        Analysis in Windows Safe Mode is supported.</p>
-                  </summary>
-                  <div class="feature-panel">
-                     <div class="feature-panel-inner console-window">
-                        <img src="images/4_scan_tasks.png" alt="РљР°СЂР°РЅС‚РёРЅ СѓРіСЂРѕР·">
-                     </div>
-                  </div>
-               </details>
-            </li>
-
             <li>
                <details class="feature-item feature-accordion-item">
                   <summary class="feature-summary">
                      <h4>
                         <i class="fas fa-file-alt"></i>
-                        <span data-i18n="about.f6.title">Logging</span>
+                        <span data-i18n="about.f2.title">Results and reports</span>
                      </h4>
-                     <p data-i18n="about.f6.desc">
-                        Detailed reports on each scanning stage and found threats
+                     <p data-i18n="about.f2.desc">
+                        Summary with object statuses, a separate log per scan, reports folder and quarantine
                      </p>
                   </summary>
                   <div class="feature-panel">
                      <div class="feature-panel-inner console-window">
-                        <img src="images/6_logging.png" alt="logging">
+                        <img src="images/gui_results.png" alt="Scan results page">
                      </div>
                   </div>
                </details>
@@ -1028,18 +974,21 @@
                <details class="feature-item feature-accordion-item">
                   <summary class="feature-summary">
                      <h4>
-                        <i class="fas fa-sliders"></i>
-                        <span data-i18n="about.f5.title">Advanced Scanning Options</span>
+                        <i class="fas fa-terminal"></i>
+                        <span data-i18n="about.f3.title">Console mode</span>
                      </h4>
-                     <p data-i18n="about.f5.desc">
-                        Wide range of launch parameters for precise scanning configuration
+                     <p data-i18n="about.f3.desc">
+                        Run without dialog boxes and use command-line options for additional scan control
                      </p>
                   </summary>
                   <div class="feature-panel">
+                     <div class="feature-panel-inner console-window">
+                        <img src="images/1_scan_processes.png" alt="Console scan output">
+                     </div>
                      <a href="https://github.com/BlendLog/MinerSearch/blob/master/README.md" target="_blank"
                         rel="noopener" style="color:#3a6bca;text-decoration:none;">
                         <i class="fas fa-external-link-alt"></i>
-                        <span data-i18n="about.f5.more">More</span>
+                        <span data-i18n="about.f3.more">All command-line options</span>
                      </a>
                   </div>
                </details>
@@ -1050,23 +999,27 @@
          <h2 class="section-title" data-i18n="nav.usage">Usage</h2>
          <ol class="usage-steps">
             <li><span style="color:#c0c0c0;" data-i18n="usage.s1">Download the latest version from GitHub Releases and
-                  extract the archive into a separate folder.</span></li>
-            <li><span style="color:#c0c0c0;" data-i18n="usage.s2">Run application as administrator. On first launch,
-                  program offers to send scan results вЂ“ this is optional.</span></li>
-            <li><span style="color:#c0c0c0;" data-i18n="usage.s3">Wait for the scan to complete.</span></li>
+                  fully extract the ENTIRE archive into a separate folder.</span></li>
+            <li><span style="color:#c0c0c0;" data-i18n="usage.s2">Run MinerSearch.exe as administrator. On first launch,
+                  accept the license agreement; sending scan statistics to the developer is optional.</span></li>
+            <li><span style="color:#c0c0c0;" data-i18n="usage.s3">Choose a scan mode: quick, full (all local drives) or
+                  selective (folder, depth and stages). During the scan you can see the current stage, object and
+                  threat counters; the Stop button correctly finalizes the scan.</span></li>
             <li><span style="color:#c0c0c0;" data-i18n="usage.s4">If unknown threats are found, the "Threat Review"
-                  window opens: choose an action for each item (Cure, Quarantine, Delete, Terminate, Disable, Skip) or
-                  set a single action for all. The "Set recommended" button restores the analyzers' recommendations;
-                  automatic acceptance can be enabled in settings or with the -norev parameter.</span></li>
-            <li><span style="color:#c0c0c0;" data-i18n="usage.s5">When finished, a form opens with a brief report.
-                  "Open Report" shows the detailed report, and "Open Quarantine" opens the quarantine manager, where you
-                  can delete or restore files, scheduled tasks and services.</span></li>
+                  page opens in the main window: for each item select an action (Cure, Quarantine, Delete, Terminate,
+                  Disable, Skip) or set a single action for all. "Apply" applies the selected actions, "Continue with
+                  recommended" restores the analyzers' recommendations, "Skip all" leaves objects untouched. Automatic
+                  acceptance can be enabled in Settings or with the -norev parameter.</span></li>
+            <li><span style="color:#c0c0c0;" data-i18n="usage.s5">The "Results" page shows the summary and the list of
+                  objects. From there you can open the log, the reports folder and quarantine, and reboot the computer
+                  if required. Quarantine stores files, scheduled tasks, services and registry entries: they can be
+                  restored or deleted.</span></li>
          </ol>
          <p class="section-text" style="margin-top: 30px;">
-            <span data-i18n="language-change">To change the language, create a file</span>
+            <span data-i18n="language-change">To change the language, open "Settings" and choose the language — the choice is saved to file</span>
             <code style="background:#111;padding:2px 6px;border-radius:3px;color:#999;font-size:13px;"
                data-i18n="language-cfg">language.cfg</code>
-            <span data-i18n="language-in">in the program folder and specify</span>
+            <span data-i18n="language-in">in the program folder; the file can also be edited manually to specify</span>
             <code style="background:#111;padding:2px 6px;border-radius:3px;color:#999;font-size:13px;"
                data-i18n="lang-ru">RU</code>
             <span data-i18n="lang-or">or</span>
